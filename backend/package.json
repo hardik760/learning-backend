@@ -2,6 +2,7 @@
   "name": "learningbackend",
   "version": "1.0.0",
   "description": "learning backend",
+  "type": "module";
   "keywords": [
     "node",
     "chai"
