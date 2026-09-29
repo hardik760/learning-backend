@@ -1,0 +1,35 @@
+{
+  "name": "backend-learning-nodejs-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build":"tsc",
+    "01" :"tsx src/01-process-node.ts",
+    "02" :"tsx src/02-cryptomodule.ts",
+    "03" :"tsx src/03-os-module.ts",
+    "04" :"tsx src/04-path-module.ts",
+    "05" :"tsx src/05-timers-module.ts",
+    "06" :"tsx src/06-callback-promises-async-await-module.ts",
+    "07" :"tsx src/07-fs-module.ts",
+    "08" :"tsx src/08-buffers.ts",
+    "09" :"tsx src/09-url-module.ts",
+    "10" :"tsx src/10-event-emitter.ts",
+    "11" :"tsx src/11-streams.ts",
+    "12" :"tsx src/12-basic-http-server.ts",
+    "13" :"tsx src/13-routing.ts",
+    "14" :"tsx src/14-reading-body.ts",
+    "15" : "tsx src/15-json-response.ts",
+    "16" : "tsx src/16-external-api-call.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
